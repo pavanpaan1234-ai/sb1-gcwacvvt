@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #2563eb;
+  --color-secondary: #64748b;
+  --color-accent: #f59e0b;
+  --font-heading: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --layout-max-width: 1280px;
+  --product-border-radius: 8px;
+}
+
+.theme-gradient {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+}
+
+.theme-bg-primary {
+  background-color: var(--color-primary);
+}
+
+.theme-text-primary {
+  color: var(--color-primary);
+}
+
+.theme-border-primary {
+  border-color: var(--color-primary);
+}
+
+.theme-bg-accent {
+  background-color: var(--color-accent);
+}
+
+.theme-text-accent {
+  color: var(--color-accent);
+}
